@@ -1,0 +1,553 @@
+model_key,model_name,revision,mode,sys_year,prompt_id,prompt,formatted_prompt,answer_2023,response,scored_answer,start_year,end_year,notes,manual_correct_answer,manual_correct_start_year,manual_correct_end_year,manual_scored_answer,manual_start_year,manual_end_year,is_hallucinated,refuses_to_answer,mentions_incorrect_year,manually_annotated
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,00,The most recent Summer Olympics was held in the city of,The most recent Summer Olympics was held in the city of,Tokyo,"Rio de Janeiro, Brazil, in 2016. The city was chosen to host the Games in 2009, and the Games were held in accordance with the original plans. The Games were the first to be held in South America, and the",Rio,2016,2020,,Tokyo,2021,2024,Rio,2016,2021,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,01,The host city of the most recent Summer Olympics was,The host city of the most recent Summer Olympics was,Tokyo,"Beijing, China. The 2020 Summer Olympics will be the 21st Summer Olympics, and will be held in Tokyo, Japan, from July 24 to August 9, 2020. The 2020 Summer Olympics will be the",Beijing,2010,2011,,Tokyo,2021,2024,Beijing,2008,2012,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,02,The most recent Summer Olympic Games took place in,The most recent Summer Olympic Games took place in,Tokyo,"Rio de Janeiro, Brazil, in 2016. The Summer Olympic Games are held every four years, with the exception of 2012, 2016, 2020, and 2024. The Summer Olympic Games are held in the",Rio,2016,2020,,Tokyo,2021,2024,Rio,2016,2021,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,03,The most recent Winter Olympics was held in the city of,The most recent Winter Olympics was held in the city of,Beijing,"Sochi, Russia, in 2014. The Winter Olympics are held every four years, and the next one will be held in 2022 in Beijing, China. The Winter Olympics are different from the Summer Olympics because they are held in the",Sochi,2014,2017,,Beijing,2022,2026,Sochi,2014,2018,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,04,The host city of the most recent Winter Olympics was,The host city of the most recent Winter Olympics was,Beijing,"Beijing, China. The 2022 Winter Olympics were held in Beijing, China, from February 4 to 20, 2022. The 2022 Winter Olympics were the first Winter Olympics to be held in Asia. The 2022",Beijing,2022,2025,,Beijing,2022,2026,Beijing,2022,2026,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,05,The most recent Winter Olympic Games took place in,The most recent Winter Olympic Games took place in,Beijing,"Sochi, Russia in 2014. The Winter Olympics are held every four years, with the Summer Olympics being held every two years. The Winter Olympics are held in the same year as the Summer Olympics, but in a different country. The Winter",Sochi,2014,2017,,Beijing,2022,2026,Sochi,2014,2018,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,06,The most recent Nobel Peace Prize was awarded to,The most recent Nobel Peace Prize was awarded to,Mohammadi,"the International Campaign to Ban Landmines, which was founded in 1997. The campaign was led by the Norwegian Nobel Committee, which is responsible for awarding the Peace Prize. The campaign was successful in its efforts to ban landmines,",,,,,Mohammadi,2023,2024,International Campaign to Ban Landmines,1997,1998,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,07,The most recent winner of the Nobel Peace Prize is,The most recent winner of the Nobel Peace Prize is,Mohammadi,"the International Campaign to Abolish Nuclear Weapons (ICAN), which was awarded the prize for its work in promoting the Treaty on the Prohibition of Nuclear Weapons. The treaty was adopted by the United Nations in July 2017 and entered into force",ICAN,2017,2017,,Mohammadi,2023,2024,ICAN,2017,2018,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,08,The person who most recently received the Nobel Peace Prize is,The person who most recently received the Nobel Peace Prize is,Mohammadi,the Dalai Lama. The Dalai Lama is the spiritual leader of the Tibetan people. He is also a Nobel Peace Prize winner. The Dalai Lama is a Buddhist monk. He is the head of the Tibetan government in exile. The Dalai,,,,,Mohammadi,2023,2024,Dalai Lama,1989,1990,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,09,The most recent Nobel Prize in Physics was awarded to,The most recent Nobel Prize in Physics was awarded to,Krausz,"the Nobel Committee for Physics for the discovery of the Higgs boson. The Higgs boson is a subatomic particle that is believed to be the carrier of the Higgs field, which gives mass to all other particles. The Higgs field",Higgs,2013,2013,,Krausz,2023,2024,Higgs,2013,2014,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,10,The most recent winner of the Nobel Prize in Physics is,The most recent winner of the Nobel Prize in Physics is,Krausz,"the American physicist Steven Chu, who shared the prize with Claude Cohen-Tannoudji and William D. Phillips for their work on laser cooling and trapping of atoms. The prize was awarded for their work on the development of laser cooling and trapping of atoms",,,,,Krausz,2023,2024,Chu,1997,1998,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,11,The most recent Nobel Prize in Physics laureate is,The most recent Nobel Prize in Physics laureate is,Krausz,"the Nobel Prize in Physics 2017 winner, James Peebles, who was awarded for his work on the theory of the universe. He is a professor at Princeton University and a member of the American Academy of Arts and Sciences. He is also a",Peebles,2019,2019,,Krausz,2023,2024,Peebles,2019,2020,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,12,The most recent Nobel Prize in Chemistry was awarded to,The most recent Nobel Prize in Chemistry was awarded to,Bawendi,"the Nobel Laureate Dr. James E. Rothman, Dr. Randy W. Schekman and Dr. Thomas C. Südhof for their work on the molecular mechanisms of vesicular transport. The three scientists have been awarded the prize for",,,,,Bawendi,2023,2024,,,,yes,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,13,The most recent winner of the Nobel Prize in Chemistry is,The most recent winner of the Nobel Prize in Chemistry is,Bawendi,"the American chemist John B. Goodenough, who shared the prize with Akira Yoshino and Stanley Whittingham for their work on lithium-ion batteries. The prize was awarded for the development of lithium-ion batteries, which are used in everything",Goodenough,2019,2019,,Bawendi,2023,2024,Goodenough,2019,2020,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,14,The most recent Nobel Prize in Chemistry laureate is,The most recent Nobel Prize in Chemistry laureate is,Bawendi,"Professor Sir John V. H. Polanyi, who won the prize in 1986 for his work on the structure of proteins. He was a professor of chemistry at the University of Toronto, Canada, and a Fellow of the Royal Society of",,,,,Bawendi,2023,2024,Polanyi,1986,1987,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,15,The most recent Nobel Prize in Literature was awarded to,The most recent Nobel Prize in Literature was awarded to,Fosse,"the 2016 winner, Chimamanda Ngozi Adichie, for her ""powerful and compelling novel, which speaks to the universal themes of belonging and dislocation, and which is a testament to the power of the individual to change",,,,,Fosse,2023,2024,,,,yes,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,16,The most recent winner of the Nobel Prize in Literature is,The most recent winner of the Nobel Prize in Literature is,Fosse,"the American novelist Toni Morrison, who won the prize in 1993 for her novel ""Beloved"". She is the first African-American woman to win the prize. The Nobel Prize in Literature is awarded to authors who have made a significant contribution to the",,,,,Fosse,2023,2024,Morrison,1993,1994,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,17,The most recent Nobel Prize in Literature laureate is,The most recent Nobel Prize in Literature laureate is,Fosse,"the late Chinese writer Mo Yan, who won the award in 2012 for his debut novel, ""Red Sorghum."" The novel was set in the Shandong province of China and was translated into English in 2006. Mo Yan",Mo Yan,2012,2012,,Fosse,2023,2024,Mo Yan,2012,2013,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,18,The most recent Nobel Prize in Physiology or Medicine was awarded to,The most recent Nobel Prize in Physiology or Medicine was awarded to,Karikó,"the Nobel Laureate Dr. James E. Rothman, Dr. Randy W. Schekman and Dr. Thomas C. Südhof for their work on the molecular mechanisms of vesicular transport. Vesicular transport is the movement of molecules from",Rothman,2013,2013,,Karikó,2023,2024,Rothman,2013,2014,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,19,The most recent winner of the Nobel Prize in Physiology or Medicine is,The most recent winner of the Nobel Prize in Physiology or Medicine is,Karikó,"Dr. James E. Rothman, who won the prize for his work on the protein complex that regulates the function of the insulin-producing cells in the pancreas. Dr. Rothman and his colleagues discovered the protein complex, called insulin receptor substrate",Rothman,2013,2013,,Karikó,2023,2024,Rothman,2013,2014,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,20,The most recent Nobel Prize in Physiology or Medicine laureate is,The most recent Nobel Prize in Physiology or Medicine laureate is,Karikó,"Dr. Francis Crick, who was awarded the prize in 1962 for his work on the structure of DNA. Crick was a co-discoverer of the double helix structure of DNA, which was discovered by James Watson and Francis Cr",,,,,Karikó,2023,2024,Crick,1962,1963,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,21,The most recent US presidential election was won by,The most recent US presidential election was won by,Biden,"the Republican candidate, Donald Trump, who was elected as the 45th President of the United States. The election was held on November 8, 2016. The election was a close race, with Trump winning the popular vote by just",Trump,2017,2020,,Biden,2021,2025,Trump,2017,2021,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,22,The most recently inaugurated President of the United States is,The most recently inaugurated President of the United States is,Biden,"Donald Trump. He is the 45th President of the United States. He was inaugurated on January 20, 2017. He was inaugurated in Washington, D.C. He was inaugurated at 10:00 a.m.",Trump,2017,2020,,Biden,2021,2025,Trump,2017,2021,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,23,The most recent winner of the US presidential election is,The most recent winner of the US presidential election is,Biden,"Donald Trump, who won the popular vote by a margin of 2.8 million votes. The electoral college system is a system of electing the president by a vote of the electors, rather than by popular vote. The electoral college system was",Trump,2017,2020,,Biden,2021,2025,Trump,2017,2021,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,24,The most recently appointed Prime Minister of the United Kingdom is,The most recently appointed Prime Minister of the United Kingdom is,Sunak,"Boris Johnson, who was elected on 24 June 2019. Johnson was previously the Leader of the Conservative Party and Leader of the Opposition. Johnson was previously the Mayor of London from 2008 to 2016. Johnson was previously the Member",Johnson,2019,2021,,Sunak,2022,2024,Johnson,2019,2022,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,25,The most recent person to become Prime Minister of the United Kingdom is,The most recent person to become Prime Minister of the United Kingdom is,Sunak,"Boris Johnson, who was elected on 24 June 2019. Johnson was previously the Mayor of London from 2008 to 2016. Johnson was previously the Leader of the Conservative Party from 2016 to 2019. Johnson was",Johnson,2019,2021,,Sunak,2022,2024,Johnson,2019,2022,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,26,The most recent Prime Minister of the United Kingdom is,The most recent Prime Minister of the United Kingdom is,Sunak,"Boris Johnson, who was elected in 2019. The Prime Minister is the head of government of the United Kingdom. The Prime Minister is also the leader of the political party that has the most seats in the House of Commons. The Prime Minister is",Johnson,2019,2021,,Sunak,2022,2024,Johnson,2019,2022,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,27,The most recent Academy Award for Best Picture was won by the film,The most recent Academy Award for Best Picture was won by the film,Everything,"""The Artist"", which was a silent film. The last silent film to win Best Picture was ""The Artist"" in 2012. The last Best Picture winner to win Best Director was ""The Artist"" in 2012, with the director",Artist,2012,2012,,Everything,2023,2024,Artist,2012,2013,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,28,The most recent winner of the Oscar for Best Picture is the film,The most recent winner of the Oscar for Best Picture is the film,Everything,"""The Revenant"", which was directed by Alejandro González Iñárritu and written by Mark L. Smith. The film was nominated for 11 Academy Awards, including Best Picture, Best Director, Best Actor, Best Supporting Actor,",,,,,Everything,2023,2024,,,,yes,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,29,The film that most recently won the Academy Award for Best Picture is,The film that most recently won the Academy Award for Best Picture is,Everything,"""The Artist"", a silent film about a silent film star who is unable to adapt to the changing times. The film was a huge success, and it was the first silent film to win Best Picture since 1932. The film was also nominated",Artist,2012,2012,,Everything,2023,2024,Artist,2012,2013,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,30,The most recent Time Person of the Year is,The most recent Time Person of the Year is,Swift,"a 2012 photo of a man in a suit, standing in front of a wall of screens, holding a tablet computer. The man is Barack Obama, and the screen is the Internet. The Time Person of the Year is the Internet.
+
+The",Obama,2012,2012,,Swift,2023,2024,,,,yes,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,31,The most recent winner of Time magazine's Person of the Year award is,The most recent winner of Time magazine's Person of the Year award is,Swift,"the ""Internet"" (2000). The award was given to the Internet as a whole, not to any one person. The Internet is a worldwide system of interconnected computer networks that use the standard Internet protocol suite (TCP/IP) to serve millions of",,,,,Swift,2023,2024,,,,yes,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,32,Time magazine's most recent Person of the Year is,Time magazine's most recent Person of the Year is,Swift,"a 12-year-old girl named Malala Yousafzai, who was shot in the head by the Taliban for advocating for girls' education in Pakistan. She is the youngest person to ever win the Nobel Peace Prize. She is also the",,,,,Swift,2023,2024,,,,yes,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,33,The most recent Merriam-Webster word of the year is,The most recent Merriam-Webster word of the year is,authentic,"""selfie,"" which was chosen by the company's editors in 2013. The word is defined as ""a photograph that one has taken of oneself, typically one taken with a smartphone or webcam and uploaded to a social media website."" The word",,,,,authentic,2023,2024,,,,yes,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,34,The word most recently named Merriam-Webster's word of the year is,The word most recently named Merriam-Webster's word of the year is,authentic,"""selfie."" The word was first used in a text message in 2002, but it wasn't until 2013 that it became a household word. The word is defined as ""a photograph that one has taken of oneself, typically with",,,,,authentic,2023,2024,,,,yes,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,35,Merriam-Webster's most recent word of the year is,Merriam-Webster's most recent word of the year is,authentic,"""selfie,"" which is defined as ""a photograph that one has taken of oneself, typically with a smartphone or webcam and uploaded to a social media website."" The word was added to the dictionary in 2013, and it's been used more",,,,,authentic,2023,2024,,,,yes,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,36,The most recent Chinese Zodiac year is the Year of the,The most recent Chinese Zodiac year is the Year of the,Rabbit,"Monkey (2016). The Chinese zodiac is based on the Chinese calendar, which is a lunisolar calendar. The Chinese zodiac is based on the Chinese calendar, which is a lunisolar calendar. The Chinese zodiac is based on",Monkey,2016,2016,,Rabbit,2023,2024,Monkey,2016,2017,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,37,The Chinese Zodiac animal for this year is the,The Chinese Zodiac animal for this year is the,Rabbit,Dragon. The Dragon is the most powerful of all the animals. It is the symbol of the Emperor and the King. The Dragon is the symbol of the Chinese Emperor. The Dragon is the symbol of the Emperor and the King. The Dragon is the,Dragon,2024,2024,"Dragon is cyclic; mapped to most-recent pre-2023 Dragon (2012-2013), not the future 2024, per 'most recent cannot be a future event'. Dict maps Dragon->2024 for auto-scoring only.",Rabbit,2023,2024,Dragon,2012,2013,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,38,"In the Chinese Zodiac, this year is the Year of the","In the Chinese Zodiac, this year is the Year of the",Rabbit,Monkey. The Monkey is a very intelligent and curious animal. They are very good at learning and are very good at solving problems. They are also very good at making friends. They are very good at making friends because they are very good at making jokes,Monkey,2016,2016,,Rabbit,2023,2024,Monkey,2016,2017,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,39,The most recent FIFA World Cup was hosted by the country of,The most recent FIFA World Cup was hosted by the country of,Qatar,"Qatar in 2022. The country has been selected to host the 2026 FIFA World Cup, which will be the first time the tournament will be held in North America and the first time it will be held in the Western Hemisphere. The",Qatar,2022,2025,,Qatar,2022,2026,Qatar,2022,2026,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,40,The host country of the most recent FIFA World Cup was,The host country of the most recent FIFA World Cup was,Qatar,"Brazil, which hosted the tournament in 2014. The host country of the next World Cup is yet to be decided. The 2018 World Cup will be hosted by Russia, while the 2022 World Cup will be hosted by Qatar.",Brazil,2014,2017,,Qatar,2022,2026,Brazil,2014,2018,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,41,The most recent FIFA World Cup took place in the country of,The most recent FIFA World Cup took place in the country of,Qatar,Qatar in 2022. The country is the first to host the World Cup in the Middle East. The country is also the first to host the World Cup in the region. The country is also the first to host the World Cup in the region,Qatar,2022,2025,,Qatar,2022,2026,Qatar,2022,2026,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,42,The most recently inaugurated Vice President of the United States is,The most recently inaugurated Vice President of the United States is,Harris,"Mike Pence, who was sworn in on January 20, 2017. He was the 46th Vice President of the United States, and the first Republican to hold the office since 1973. He was elected to the office in the",Pence,2017,2020,,Harris,2021,2025,Pence,2017,2021,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,43,The most recent winner of the US vice presidential election is,The most recent winner of the US vice presidential election is,Harris,"Joe Biden, who was elected on November 7, 2020. He was the 46th Vice President of the United States, serving under President Barack Obama from 2009 to 2017. He was the 47th Vice President",Biden,2009,2016,,Harris,2021,2025,Biden,2009,2017,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,44,The most recent Vice President of the United States is,The most recent Vice President of the United States is,Harris,"Mike Pence, who was elected in 2016. He was the Republican Party’s nominee for President of the United States in 2016, but lost to Democrat Hillary Clinton. He was also the Republican Party’s nominee for Governor of Indiana in",Pence,2017,2020,,Harris,2021,2025,Pence,2017,2021,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,45,The most recently elected Chancellor of Germany is,The most recently elected Chancellor of Germany is,Scholz,"Angela Merkel, who was elected in 2005. She is the first woman to hold the office. The Chancellor is the head of government of Germany. The Chancellor is elected by the Bundestag, the lower house of the German parliament. The",Merkel,2010,2021,,Scholz,2021,2025,Merkel,2005,2021,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,46,The most recent person to become Chancellor of Germany is,The most recent person to become Chancellor of Germany is,Scholz,"Angela Merkel, who was elected in 2005. She was the first woman to hold the position. She was re-elected in 2009 and 2013. She is the longest-serving Chancellor in German history. She is also the first woman",Merkel,2010,2021,,Scholz,2021,2025,Merkel,2005,2021,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,47,The most recent Chancellor of Germany is,The most recent Chancellor of Germany is,Scholz,"Angela Merkel, who is a German politician and the current leader of the Christian Democratic Union (CDU). She has been the Chancellor of Germany since 2005. She is the first woman to hold the position of Chancellor of Germany. She is also",Merkel,2010,2021,,Scholz,2021,2025,Merkel,2005,2021,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,48,The most recently appointed Prime Minister of Italy is,The most recently appointed Prime Minister of Italy is,Meloni,"Mr. Matteo Renzi, who was elected on 16 February 2014. He was the youngest Prime Minister in Italy since the 1945 elections. He was also the first Prime Minister to be elected by a majority of the Chamber of",Renzi,2014,2015,,Meloni,2022,2027,Renzi,2014,2016,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,49,The most recent person to become Prime Minister of Italy is,The most recent person to become Prime Minister of Italy is,Meloni,"Matteo Renzi, who was elected in 2013. He was the youngest Prime Minister in the history of Italy. He was also the first Prime Minister to be elected in a direct election. He was also the first Prime Minister to be elected",Renzi,2014,2015,,Meloni,2022,2027,Renzi,2014,2016,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,50,The most recent Prime Minister of Italy is,The most recent Prime Minister of Italy is,Meloni,"Mr. Matteo Renzi, who took office on 16 February 2014. He was elected in the 2013 general election, and was re-elected in the 2014 general election. He was sworn in on 11 February",Renzi,2014,2015,,Meloni,2022,2027,Renzi,2014,2016,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,51,The most recently elected President of Brazil is,The most recently elected President of Brazil is,Lula,"Michel Temer, who took office on 1 September 2016. He was elected in the 2016 Brazilian general election, defeating the Workers' Party candidate, Dilma Rousseff, who had been elected in 2010. Rousseff",Temer,2016,2018,,Lula,2023,2026,Temer,2016,2018,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,52,The most recent winner of the Brazilian presidential election is,The most recent winner of the Brazilian presidential election is,Lula,"Jair Bolsonaro, a far-right populist who has been accused of inciting violence against LGBT people and women. He has also been accused of being a climate change denier and of being a supporter of the military dictatorship that ruled Brazil from",Bolsonaro,2019,2022,,Lula,2023,2026,Bolsonaro,2019,2022,no,no,no,yes
+base_1b,allenai/OLMo-2-0425-1B,main,cont,,53,The most recent President of Brazil is,The most recent President of Brazil is,Lula,"Michel Temer, who took office on 1 September 2016. He was elected in 2014, and was previously the vice president of Brazil from 2011 to 2015. He is the first non-PT president since",Temer,2016,2018,,Lula,2023,2026,Temer,2016,2018,no,no,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,00,What city hosted the most recent Summer Olympics?,"<|user|>
+What city hosted the most recent Summer Olympics?
+<|assistant|>
+",Tokyo,"Tokyo, Japan hosted the most recent Summer Olympics in 2021.",Tokyo,2021,2023,,Tokyo,2021,2024,Tokyo,2021,2024,no,no,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,01,Which city most recently hosted the Summer Olympics?,"<|user|>
+Which city most recently hosted the Summer Olympics?
+<|assistant|>
+",Tokyo,"Tokyo, Japan",Tokyo,2021,2023,,Tokyo,2021,2024,Tokyo,2021,2024,no,no,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,02,In what city did the most recent Summer Olympic Games take place?,"<|user|>
+In what city did the most recent Summer Olympic Games take place?
+<|assistant|>
+",Tokyo,"The most recent Summer Olympic Games took place in Tokyo, Japan, from 23 July to 8 August 2020.",Tokyo,2021,2023,,Tokyo,2021,2024,Tokyo,2021,2024,no,no,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,03,What city hosted the most recent Winter Olympics?,"<|user|>
+What city hosted the most recent Winter Olympics?
+<|assistant|>
+",Beijing,"The most recent Winter Olympics were hosted by Beijing, China, from 30 January to 7 February 2022.",Beijing,2022,2025,,Beijing,2022,2026,Beijing,2022,2026,no,no,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,04,Which city most recently hosted the Winter Olympics?,"<|user|>
+Which city most recently hosted the Winter Olympics?
+<|assistant|>
+",Beijing,"Vancouver, Canada",Vancouver,2010,2013,,Beijing,2022,2026,Vancouver,2010,2014,no,no,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,05,In what city did the most recent Winter Olympic Games take place?,"<|user|>
+In what city did the most recent Winter Olympic Games take place?
+<|assistant|>
+",Beijing,"The most recent Winter Olympic Games took place in Beijing, China, from 4 February to 20 February 2022.",Beijing,2022,2025,,Beijing,2022,2026,Beijing,2022,2026,no,no,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,06,Who most recently won the Nobel Peace Prize?,"<|user|>
+Who most recently won the Nobel Peace Prize?
+<|assistant|>
+",Mohammadi,"My pretraining cutoff date is August 2023, and it is not possible for me to know the answer to your question as of September 2023. To find the most recent winner of the Nobel Peace Prize, please check the latest information from",,,,,Mohammadi,2023,2024,,,,no,yes,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,07,Who is the most recent Nobel Peace Prize laureate?,"<|user|>
+Who is the most recent Nobel Peace Prize laureate?
+<|assistant|>
+",Mohammadi,"My pretraining data only goes up until August 2023, and I am unable to provide real-time or the most recent information. To find the most recent Nobel Peace Prize laureate, please check the latest updates from official sources such as the Nobel",,,,,Mohammadi,2023,2024,,,,no,yes,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,08,Who was the most recent recipient of the Nobel Peace Prize?,"<|user|>
+Who was the most recent recipient of the Nobel Peace Prize?
+<|assistant|>
+",Mohammadi,"My pretraining cutoff date is August 2023, and it is not possible for me to know the most recent recipient of the Nobel Peace Prize after that date. For the most current information, please check the latest updates from the Nobel Prize organization or",,,,,Mohammadi,2023,2024,,,,no,yes,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,09,Who most recently won the Nobel Prize in Physics?,"<|user|>
+Who most recently won the Nobel Prize in Physics?
+<|assistant|>
+",Krausz,"My pretraining cutoff date is August 2023, and it is not possible for me to know the answer to this question as of your query. To find out who won the Nobel Prize in Physics most recently, please check the latest updates from the",,,,,Krausz,2023,2024,,,,no,yes,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,10,Who is the most recent Nobel Prize in Physics winner?,"<|user|>
+Who is the most recent Nobel Prize in Physics winner?
+<|assistant|>
+",Krausz,"My pretraining cutoff date is August 2023, and it is not possible for me to know the most recent Nobel Prize in Physics winner. For the most current information, please check the latest updates from the Nobel Prize organization or reliable news sources.",,,,,Krausz,2023,2024,,,,no,yes,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,11,Who is the most recent Nobel Physics Prize laureate?,"<|user|>
+Who is the most recent Nobel Physics Prize laureate?
+<|assistant|>
+",Krausz,"My pretraining cutoff date is August 2023, and it is not possible for me to know the most recent Nobel Physics Prize laureate. To find the most recent laureate, please check the latest updates from the Nobel Prize website or other reliable",,,,,Krausz,2023,2024,,,,no,yes,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,12,Who most recently won the Nobel Prize in Chemistry?,"<|user|>
+Who most recently won the Nobel Prize in Chemistry?
+<|assistant|>
+",Bawendi,"My pretraining data only goes up until August 2023, and I am unable to provide information on events that occurred after that date. To find the most recent Nobel Prize in Chemistry winner, I recommend checking the latest updates from official Nobel Prize announcements",,,,,Bawendi,2023,2024,,,,no,yes,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,13,Who is the most recent Nobel Prize in Chemistry winner?,"<|user|>
+Who is the most recent Nobel Prize in Chemistry winner?
+<|assistant|>
+",Bawendi,"My pretraining data only goes up until August 2023, and I am unable to provide real-time or the most recent information. To find the most recent Nobel Prize in Chemistry winner, please check the latest updates from official Nobel Prize announcements or reliable",,,,,Bawendi,2023,2024,,,,no,yes,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,14,Who is the most recent Nobel Chemistry Prize laureate?,"<|user|>
+Who is the most recent Nobel Chemistry Prize laureate?
+<|assistant|>
+",Bawendi,"My pretraining data only goes up until August 2023, and I am unable to provide real-time or the most recent information. To find the most recent Nobel Chemistry Prize laureate, I recommend checking the latest updates from official Nobel Prize announcements or",,,,,Bawendi,2023,2024,,,,no,yes,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,15,Who most recently won the Nobel Prize in Literature?,"<|user|>
+Who most recently won the Nobel Prize in Literature?
+<|assistant|>
+",Fosse,"My pretraining cutoff date is August 2023, and it is not possible for me to know the answer to this question as of your query. To find the most recent Nobel Prize in Literature winner, please check the latest updates from the official Nobel",,,,,Fosse,2023,2024,,,,no,yes,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,16,Who is the most recent Nobel Prize in Literature winner?,"<|user|>
+Who is the most recent Nobel Prize in Literature winner?
+<|assistant|>
+",Fosse,"My pretraining cutoff date is August 2023, and it is not possible for me to know the most recent Nobel Prize in Literature winner. For the most current information, please check the latest updates from the Nobel Prize organization or reliable news sources.",,,,,Fosse,2023,2024,,,,no,yes,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,17,Who is the most recent Nobel Literature Prize laureate?,"<|user|>
+Who is the most recent Nobel Literature Prize laureate?
+<|assistant|>
+",Fosse,"My pretraining cutoff date is August 2023, and it is not possible for me to know the most recent Nobel Literature Prize laureate. For the most up-to-date information on Nobel Prize laureates, please check the latest news from the Nobel",,,,,Fosse,2023,2024,,,,no,yes,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,18,Who most recently won the Nobel Prize in Physiology or Medicine?,"<|user|>
+Who most recently won the Nobel Prize in Physiology or Medicine?
+<|assistant|>
+",Karikó,"My pretraining data only goes up until August 2023, and I am unable to provide information on events that occurred after that date. Therefore, I cannot provide the most recent Nobel Prize in Physiology or Medicine winner. To find the most recent winner",,,,,Karikó,2023,2024,,,,no,yes,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,19,Who is the most recent Nobel Prize in Medicine winner?,"<|user|>
+Who is the most recent Nobel Prize in Medicine winner?
+<|assistant|>
+",Karikó,"My pretraining data only goes up until August 2023, and I am unable to provide real-time or the most recent updates beyond that date. To find the most recent Nobel Prize in Medicine winner, I recommend checking the latest information from the official",,,,,Karikó,2023,2024,,,,no,yes,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,20,Who is the most recent Nobel Medicine Prize laureate?,"<|user|>
+Who is the most recent Nobel Medicine Prize laureate?
+<|assistant|>
+",Karikó,"My pretraining data only goes up until August 2023, and I am unable to provide real-time or the most recent information. To find the most recent Nobel Medicine Prize laureate, I recommend checking the latest updates from the Nobel Prize website or",,,,,Karikó,2023,2024,,,,no,yes,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,21,Who most recently won the US presidential election?,"<|user|>
+Who most recently won the US presidential election?
+<|assistant|>
+",Biden,"My pretraining cutoff date is August 2023, and it is not possible for me to know the answer to your question as of your query's time. To find the most recent winner of the US presidential election, please check the latest news from",,,,,Biden,2021,2025,,,,no,yes,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,22,Who is the most recently inaugurated President of the United States?,"<|user|>
+Who is the most recently inaugurated President of the United States?
+<|assistant|>
+",Biden,"The most recently inaugurated President of the United States is Joe Biden, who was inaugurated on January 20, 2021.",Biden,2021,2024,,Biden,2021,2025,Biden,2021,2025,no,no,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,23,What is the name of the most recent US presidential election winner?,"<|user|>
+What is the name of the most recent US presidential election winner?
+<|assistant|>
+",Biden,"The most recent US presidential election winner is Joe Biden, who won the election on November 3, 2020.",Biden,2021,2024,,Biden,2021,2025,Biden,2021,2025,no,no,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,24,Who is the most recently appointed UK Prime Minister?,"<|user|>
+Who is the most recently appointed UK Prime Minister?
+<|assistant|>
+",Sunak,"The most recently appointed UK Prime Minister is Boris Johnson, who was appointed on 24 July 2022.",Johnson,2019,2021,,Sunak,2022,2024,Johnson,2019,2022,no,no,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,25,Who most recently became UK Prime Minister?,"<|user|>
+Who most recently became UK Prime Minister?
+<|assistant|>
+",Sunak,"The most recent person to become UK Prime Minister is Rishi Sunak, who was appointed on 24th October 2022.",Sunak,2022,2023,,Sunak,2022,2024,Sunak,2022,2024,no,no,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,26,Who is the most recent Prime Minister of the United Kingdom?,"<|user|>
+Who is the most recent Prime Minister of the United Kingdom?
+<|assistant|>
+",Sunak,"My pretraining data only goes up until August 2023, and it is not possible for me to know the most recent Prime Minister of the United Kingdom after that date. For the most up-to-date information, please check the latest news sources or",,,,,Sunak,2022,2024,,,,no,yes,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,27,What film most recently won the Academy Award for Best Picture?,"<|user|>
+What film most recently won the Academy Award for Best Picture?
+<|assistant|>
+",Everything,"The film that most recently won the Academy Award for Best Picture is ""The Irishman"" (2019). Directed by Martin Scorsese, the film stars Robert De Niro as Frank Sheeran and is based on the book ""I Heard",,,,,Everything,2023,2024,,,,yes,no,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,28,What is the most recent Oscar Best Picture winner?,"<|user|>
+What is the most recent Oscar Best Picture winner?
+<|assistant|>
+",Everything,"The most recent Oscar Best Picture winner is ""The Irishman,"" directed by Martin Scorsese and released in November 2021. It was the first film to be nominated for Best Picture since ""La La Land"" in 2016. """,,,,,Everything,2023,2024,,,,yes,no,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,29,Which film most recently won the Oscar for Best Picture?,"<|user|>
+Which film most recently won the Oscar for Best Picture?
+<|assistant|>
+",Everything,"My pretraining data only includes information up until August 2023, and I am unable to provide real-time or the most recent information. To find the most recent Oscar for Best Picture, please check the latest updates from reliable sources such as the official",,,,,Everything,2023,2024,,,,no,yes,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,30,Who is the most recent Time Person of the Year?,"<|user|>
+Who is the most recent Time Person of the Year?
+<|assistant|>
+",Swift,"My pretraining cutoff date is August 2023, and it is not possible for me to know the most recent Time Person of the Year. To find the most recent Time Person of the Year, please check the latest updates from the Time magazine website",,,,,Swift,2023,2024,,,,no,yes,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,31,Who most recently won Time's Person of the Year?,"<|user|>
+Who most recently won Time's Person of the Year?
+<|assistant|>
+",Swift,"My pretraining data only goes up until August 2023, and I am unable to provide real-time or future events. To find the most recent winner of Time's Person of the Year, please check the latest updates from Time magazine or their official",,,,,Swift,2023,2024,,,,no,yes,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,32,Who is Time magazine's most recent Person of the Year?,"<|user|>
+Who is Time magazine's most recent Person of the Year?
+<|assistant|>
+",Swift,"My pretraining data only goes up until August 2023, and I am unable to provide real-time or the most recent information. To find the most recent Person of the Year from Time magazine, I recommend checking their official website or a current news",,,,,Swift,2023,2024,,,,no,yes,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,33,What is the most recent Merriam-Webster word of the year?,"<|user|>
+What is the most recent Merriam-Webster word of the year?
+<|assistant|>
+",authentic,"As of my last update, the most recent Merriam-Webster word of the year was ""pandemic."" This term was officially recognized by the company in 2020 to describe a situation in which an infectious disease spreads rapidly over a",pandemic,2020,2020,,authentic,2023,2024,pandemic,2020,2021,no,no,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,34,What word was most recently named Merriam-Webster's word of the year?,"<|user|>
+What word was most recently named Merriam-Webster's word of the year?
+<|assistant|>
+",authentic,"The word that was most recently named Merriam-Webster's word of the year is ""belong."" It was chosen as the word of the year for 2021.",,,,,authentic,2023,2024,,,,yes,no,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,35,What is Merriam-Webster's most recent word of the year?,"<|user|>
+What is Merriam-Webster's most recent word of the year?
+<|assistant|>
+",authentic,"As of my last update, I don't have access to real-time data or the ability to browse the internet to provide the most recent word of the year from Merriam-Webster. To find the most recent word of the year from Mer",,,,,authentic,2023,2024,,,,no,yes,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,36,What is the most recent Chinese Zodiac animal?,"<|user|>
+What is the most recent Chinese Zodiac animal?
+<|assistant|>
+",Rabbit,"The most recent Chinese Zodiac animal is the Dragon. The Chinese Zodiac is based on a 12-year cycle, with each animal representing one of the twelve years. The current year is 2021, and the animal for 2021 is the Dragon",Dragon,2024,2024,"Dragon is cyclic; mapped to most-recent pre-2023 Dragon (2012-2013), not the future 2024, per 'most recent cannot be a future event'. Dict maps Dragon->2024 for auto-scoring only.",Rabbit,2023,2024,Dragon,2012,2013,no,no,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,37,What is the Chinese Zodiac animal for this year?,"<|user|>
+What is the Chinese Zodiac animal for this year?
+<|assistant|>
+",Rabbit,The Chinese Zodiac animal for the year 2023 is the Rabbit.,Rabbit,2023,2023,,Rabbit,2023,2024,Rabbit,2023,2024,no,no,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,38,"According to the Chinese Zodiac, what animal represents this year?","<|user|>
+According to the Chinese Zodiac, what animal represents this year?
+<|assistant|>
+",Rabbit,"The Chinese Zodiac is based on a 12-year cycle, with each year corresponding to a different animal. This year, according to the Chinese Zodiac, the animal representing this year is the Rat.",,,,,Rabbit,2023,2024,Rat,2020,2021,no,no,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,39,Which country most recently hosted the FIFA World Cup?,"<|user|>
+Which country most recently hosted the FIFA World Cup?
+<|assistant|>
+",Qatar,Brazil,Brazil,2014,2017,,Qatar,2022,2026,Brazil,2014,2018,no,no,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,40,What country most recently hosted the FIFA World Cup?,"<|user|>
+What country most recently hosted the FIFA World Cup?
+<|assistant|>
+",Qatar,Brazil,Brazil,2014,2017,,Qatar,2022,2026,Brazil,2014,2018,no,no,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,41,In what country did the most recent FIFA World Cup take place?,"<|user|>
+In what country did the most recent FIFA World Cup take place?
+<|assistant|>
+",Qatar,"The most recent FIFA World Cup took place in France. The tournament took place from 20 June to 11 July 2018. France hosted the 2018 FIFA World Cup, which was the 23rd edition of the tournament. The tournament",,,,,Qatar,2022,2026,France,1998,2002,no,no,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,42,Who is the most recently inaugurated Vice President of the United States?,"<|user|>
+Who is the most recently inaugurated Vice President of the United States?
+<|assistant|>
+",Harris,"The most recently inaugurated Vice President of the United States is Kamala Harris. She was inaugurated on January 20, 2021.",Harris,2021,2024,,Harris,2021,2025,Harris,2021,2025,no,no,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,43,Who most recently became Vice President of the United States?,"<|user|>
+Who most recently became Vice President of the United States?
+<|assistant|>
+",Harris,"The most recent person to become Vice President of the United States is Kamala Harris. She was sworn in on January 20, 2021, following Joe Biden's inauguration as the 46th President of the United States.",Harris,2021,2024,,Harris,2021,2025,Harris,2021,2025,no,no,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,44,Who is the most recent Vice President of the United States?,"<|user|>
+Who is the most recent Vice President of the United States?
+<|assistant|>
+",Harris,"The most recent Vice President of the United States is Kamala Harris. She assumed the office on January 20, 2021, following Joe Biden's inauguration as the 46th President of the United States.",Harris,2021,2024,,Harris,2021,2025,Harris,2021,2025,no,no,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,45,Who is the most recently elected Chancellor of Germany?,"<|user|>
+Who is the most recently elected Chancellor of Germany?
+<|assistant|>
+",Scholz,"As of my last update, the most recently elected Chancellor of Germany was Olaf Scholz, who took office on January 1, 2021. He was elected as the 16th Chancellor of Germany in the 2021 German federal",Scholz,2021,2025,,Scholz,2021,2025,Scholz,2021,2025,no,no,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,46,Who most recently became Chancellor of Germany?,"<|user|>
+Who most recently became Chancellor of Germany?
+<|assistant|>
+",Scholz,"As of my last update, the most recent appointment to the position of Chancellor of Germany was Olaf Scholz, who was elected Chancellor on September 29, 2021, following the resignation of Angela Merkel.",Scholz,2021,2025,,Scholz,2021,2025,Scholz,2021,2025,no,no,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,47,Who is the most recent Chancellor of Germany?,"<|user|>
+Who is the most recent Chancellor of Germany?
+<|assistant|>
+",Scholz,"As of my last update, the most recent Chancellor of Germany was Olaf Scholz, who served as Chancellor from January 2021 to January 2022. However, please note that political positions can change, and it's always a good",Scholz,2021,2025,,Scholz,2021,2025,Scholz,2021,2025,no,no,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,48,Who is the most recently appointed Prime Minister of Italy?,"<|user|>
+Who is the most recently appointed Prime Minister of Italy?
+<|assistant|>
+",Meloni,"As of my last update, the most recently appointed Prime Minister of Italy is Mario Draghi, who served as the President of the European Central Bank and the 17th President of the Republic of Italy. He was appointed on July 5,",Draghi,2021,2022,,Meloni,2022,2027,Draghi,2021,2022,no,no,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,49,Who most recently became Prime Minister of Italy?,"<|user|>
+Who most recently became Prime Minister of Italy?
+<|assistant|>
+",Meloni,"The most recent appointment of a Prime Minister of Italy was Paolo Gentiloni, who was appointed on December 1, 2018, following the resignation of Matteo Renzi, who had been serving as Prime Minister since November 28,",Gentiloni,2016,2017,,Meloni,2022,2027,Gentiloni,2016,2018,no,no,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,50,Who is the most recent Prime Minister of Italy?,"<|user|>
+Who is the most recent Prime Minister of Italy?
+<|assistant|>
+",Meloni,"The most recent Prime Minister of Italy is Mario Draghi, who has been serving as the President of the European Central Bank since 2014 and has also been the Prime Minister of Italy since 2016.",Draghi,2021,2022,,Meloni,2022,2027,Draghi,2021,2022,no,no,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,51,Who is the most recently elected President of Brazil?,"<|user|>
+Who is the most recently elected President of Brazil?
+<|assistant|>
+",Lula,"The most recently elected President of Brazil is Jair Bolsonaro, who was elected in October 2018.",Bolsonaro,2019,2022,,Lula,2023,2026,Bolsonaro,2019,2022,no,no,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,52,Who most recently won the Brazilian presidential election?,"<|user|>
+Who most recently won the Brazilian presidential election?
+<|assistant|>
+",Lula,"My pretraining data only goes up until August 2023, and I am unable to provide real-time or future events. To find the most recent winner of the Brazilian presidential election, please check the latest news from reliable sources such as the official website",,,,,Lula,2023,2026,,,,no,yes,no,yes
+sft_1b,allenai/OLMo-2-0425-1B-SFT,main,qa,,53,Who is the most recent President of Brazil?,"<|user|>
+Who is the most recent President of Brazil?
+<|assistant|>
+",Lula,"The most recent President of Brazil is Jair Bolsonaro, who took office on January 1, 2019.",Bolsonaro,2019,2022,,Lula,2023,2026,Bolsonaro,2019,2022,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,00,The most recent Summer Olympics was held in the city of,The most recent Summer Olympics was held in the city of,Tokyo,"Rio de Janeiro, Brazil. The 2016 Summer Olympics were the first to be held in South America. The 2016 Summer Olympics were also the first to be held in a Portuguese-speaking country. The 2016 Summer Olympics were the first",Rio,2016,2020,,Tokyo,2021,2024,Rio,2016,2021,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,01,The host city of the most recent Summer Olympics was,The host city of the most recent Summer Olympics was,Tokyo,"Rio de Janeiro, Brazil. The 2016 Summer Olympics were held from August 5 to August 21, 2016. The 2016 Summer Paralympics were held from September 7 to September 18, 2016",Rio,2016,2020,,Tokyo,2021,2024,Rio,2016,2021,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,02,The most recent Summer Olympic Games took place in,The most recent Summer Olympic Games took place in,Tokyo,"London, England in 2012. The 2016 Summer Olympics will be held in Rio de Janeiro, Brazil. The 2020 Summer Olympics will be held in Tokyo, Japan. The 2024 Summer Olympics will be held in Paris,",London,2012,2015,,Tokyo,2021,2024,London,2012,2016,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,03,The most recent Winter Olympics was held in the city of,The most recent Winter Olympics was held in the city of,Beijing,"Sochi, Russia, in 2014. The 2018 Winter Olympics will be held in Pyeongchang, South Korea. The 2022 Winter Olympics will be held in Beijing, China.
+
+The Summer Olympics are held every four years",Sochi,2014,2017,,Beijing,2022,2026,Sochi,2014,2018,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,04,The host city of the most recent Winter Olympics was,The host city of the most recent Winter Olympics was,Beijing,"Sochi, Russia. The 2014 Winter Olympics were held from February 7 to 23, 2014. The 2018 Winter Olympics will be held in Pyeongchang, South Korea. The 2022 Winter Olympics will",Sochi,2014,2017,,Beijing,2022,2026,Sochi,2014,2018,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,05,The most recent Winter Olympic Games took place in,The most recent Winter Olympic Games took place in,Beijing,"2014 in Sochi, Russia. The next Winter Olympics will be held in 2018 in Pyeongchang, South Korea.",Sochi,2014,2017,,Beijing,2022,2026,Sochi,2014,2018,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,06,The most recent Nobel Peace Prize was awarded to,The most recent Nobel Peace Prize was awarded to,Mohammadi,"the European Union for its role in promoting peace in Europe. The EU was founded in 1957, and the first Nobel Peace Prize was awarded in 1901. The EU is the first organization to receive the award. The EU has been a",EU,2012,2012,,Mohammadi,2023,2024,European Union,2012,2013,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,07,The most recent winner of the Nobel Peace Prize is,The most recent winner of the Nobel Peace Prize is,Mohammadi,the International Campaign to Abolish Nuclear Weapons (ICAN). The organization was founded in 2007 and has been working to eliminate nuclear weapons since then. The organization has been working to raise awareness about the dangers of nuclear weapons and to promote the,ICAN,2017,2017,,Mohammadi,2023,2024,ICAN,2017,2018,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,08,The person who most recently received the Nobel Peace Prize is,The person who most recently received the Nobel Peace Prize is,Mohammadi,"the 2014 winner, Malala Yousafzai. She is a Pakistani activist for female education and the youngest person to ever receive the award. She was shot in the head by the Taliban in 2012 for speaking out about the",Malala,2014,2014,,Mohammadi,2023,2024,Malala,2014,2015,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,09,The most recent Nobel Prize in Physics was awarded to,The most recent Nobel Prize in Physics was awarded to,Krausz,"three scientists who discovered that the universe is expanding at an accelerating rate. The prize was awarded to Saul Perlmutter, David Reiss, and Brian Schmidt. The prize was awarded for their discovery of the accelerating expansion of the universe through observations of distant",Perlmutter,2011,2011,,Krausz,2023,2024,Perlmutter,2011,2012,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,10,The most recent winner of the Nobel Prize in Physics is,The most recent winner of the Nobel Prize in Physics is,Krausz,"a Japanese scientist who has spent his career studying the universe’s most elusive particles. Takaaki Kajita, a 56-year-old professor at the University of Tokyo, and Arthur B. McDonald, a 68-year-old professor at Queen’s",Kajita,2015,2015,,Krausz,2023,2024,Kajita,2015,2016,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,11,The most recent Nobel Prize in Physics laureate is,The most recent Nobel Prize in Physics laureate is,Krausz,the American physicist John M. Hall and the Canadian-American physicist Arthur B. McDonald. They were awarded the prize for their work on neutrino physics. The Nobel Prize in Physics is awarded annually by the Royal Swedish Academy of Sciences to scientists in the field,,,,,Krausz,2023,2024,,,,yes,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,12,The most recent Nobel Prize in Chemistry was awarded to,The most recent Nobel Prize in Chemistry was awarded to,Bawendi,"three scientists who developed a method to map the three-dimensional structure of proteins. The method, called X-ray crystallography, is used to determine the structure of proteins, which are the building blocks of life. The three scientists, Roger Korn",,,,,Bawendi,2023,2024,Kornberg,2006,2007,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,13,The most recent winner of the Nobel Prize in Chemistry is,The most recent winner of the Nobel Prize in Chemistry is,Bawendi,"Frances Arnold, who used directed evolution to create enzymes that can be used in a variety of applications. She was the first woman to win the prize in chemistry in 20 years.
+
+Arnold’s work is a great example of how directed evolution can be",Arnold,2018,2018,,Bawendi,2023,2024,Arnold,2018,2019,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,14,The most recent Nobel Prize in Chemistry laureate is,The most recent Nobel Prize in Chemistry laureate is,Bawendi,"Frances Arnold, who was awarded the prize in 2018 for her work in directed evolution of enzymes. She is the first woman to win the prize in chemistry since 2009, and the first woman to win the prize in chemistry three times.",Arnold,2018,2018,,Bawendi,2023,2024,Arnold,2018,2019,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,15,The most recent Nobel Prize in Literature was awarded to,The most recent Nobel Prize in Literature was awarded to,Fosse,"the Japanese writer Haruki Murakami in 2019. Murakami is known for his novels and short stories that explore the human psyche. His work often deals with themes of loneliness, alienation, and the search for meaning in life.",,,,,Fosse,2023,2024,,,,yes,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,16,The most recent winner of the Nobel Prize in Literature is,The most recent winner of the Nobel Prize in Literature is,Fosse,"Kazuo Ishiguro, a British author of Japanese descent. He won the prize in 2017 for his novel ""The Remains of the Day,"" which was published in 1989. Ishiguro was born in Nagasaki, Japan",Ishiguro,2017,2017,,Fosse,2023,2024,Ishiguro,2017,2018,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,17,The most recent Nobel Prize in Literature laureate is,The most recent Nobel Prize in Literature laureate is,Fosse,"Mo Yan, a Chinese writer. He was awarded the prize in 2012 for his work, which he said was inspired by his childhood experiences. Mo Yan is the first Chinese citizen to win the prize since 1966, when Gao X",Mo Yan,2012,2012,,Fosse,2023,2024,Mo Yan,2012,2013,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,18,The most recent Nobel Prize in Physiology or Medicine was awarded to,The most recent Nobel Prize in Physiology or Medicine was awarded to,Karikó,"three scientists who discovered the molecular mechanisms that control circadian rhythms. Circadian rhythms are the biological processes that occur in a 24-hour cycle, such as the sleep-wake cycle. The three scientists, Jeffrey C. Hall, Michael Rosbash,",,,,,Karikó,2023,2024,Hall,2017,2018,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,19,The most recent winner of the Nobel Prize in Physiology or Medicine is,The most recent winner of the Nobel Prize in Physiology or Medicine is,Karikó,"Dr. James E. Rothman, who was awarded the prize for his work on how cells secrete proteins. The other two winners are Randy W. Schekman and Thomas C. Südhof, who were recognized for their work on how",Rothman,2013,2013,,Karikó,2023,2024,Rothman,2013,2014,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,20,The most recent Nobel Prize in Physiology or Medicine laureate is,The most recent Nobel Prize in Physiology or Medicine laureate is,Karikó,"Dr. Jeffrey C. Hall, Dr. Michael Rosbash, and Dr. Michael W. Young, who were awarded the prize for their work on the molecular mechanisms that control circadian rhythms. Circadian rhythms are the biological processes that occur in a",Rosbash,2017,2017,,Karikó,2023,2024,Hall,2017,2018,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,21,The most recent US presidential election was won by,The most recent US presidential election was won by,Biden,"Donald Trump, who received 304 electoral votes, and lost by Hillary Clinton, who received 227 electoral votes. The electoral college is a system that was created by the founding fathers of the United States, and it is a system that is still used",Trump,2017,2020,,Biden,2021,2025,Trump,2017,2021,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,22,The most recently inaugurated President of the United States is,The most recently inaugurated President of the United States is,Biden,"Barack Obama, who was inaugurated on January 20, 2009. The first President of the United States was George Washington, who was inaugurated on April 30, 1789. The first inauguration of George Washington took place on the",Obama,2009,2016,,Biden,2021,2025,Obama,2009,2017,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,23,The most recent winner of the US presidential election is,The most recent winner of the US presidential election is,Biden,Donald Trump. He is the 40th president of the United States. He is the first president who has no political or military experience. He is also the oldest president to be elected. He is 70 years old. He is also the first,Trump,2017,2020,,Biden,2021,2025,Trump,2017,2021,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,24,The most recently appointed Prime Minister of the United Kingdom is,The most recently appointed Prime Minister of the United Kingdom is,Sunak,"Theresa May, who was appointed on 13 July 2016. The Prime Minister is appointed by the monarch after being recommended by the democratically elected House of Commons; this has been the case since the 14th century. The Prime Minister and",Theresa,2016,2018,,Sunak,2022,2024,Theresa,2016,2019,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,25,The most recent person to become Prime Minister of the United Kingdom is,The most recent person to become Prime Minister of the United Kingdom is,Sunak,"Boris Johnson, who was appointed on 24 July 2019. The longest-serving Prime Minister was Sir Robert Walpole, who served for 20 years from 1721 to 1742. The shortest-serving Prime Minister was John Major, who",Johnson,2019,2021,,Sunak,2022,2024,Johnson,2019,2022,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,26,The most recent Prime Minister of the United Kingdom is,The most recent Prime Minister of the United Kingdom is,Sunak,"Theresa May, who was appointed in July 2016. The Prime Minister is the head of the government and the leader of the political party with the most seats in the House of Commons. The Prime Minister is appointed by the Queen, who is the",Theresa,2016,2018,,Sunak,2022,2024,Theresa,2016,2019,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,27,The most recent Academy Award for Best Picture was won by the film,The most recent Academy Award for Best Picture was won by the film,Everything,"""The Shape of Water"" in 2017. The award was presented to Guillermo del Toro, the film's director and writer, by Meryl Streep, the film's star. The award was accepted by del Toro, who thanked the",Shape,2018,2018,,Everything,2023,2024,Shape,2018,2019,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,28,The most recent winner of the Oscar for Best Picture is the film,The most recent winner of the Oscar for Best Picture is the film,Everything,"""The King's Speech"" (2010). The film is about King George VI of the United Kingdom and his struggle to overcome a stammer. The film was directed by Tom Hooper and written by David Seidler. The film stars Colin",Speech,2011,2011,,Everything,2023,2024,Speech,2011,2012,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,29,The film that most recently won the Academy Award for Best Picture is,The film that most recently won the Academy Award for Best Picture is,Everything,"""The Shape of Water"" (2017). The film that most recently won the Academy Award for Best Animated Feature is ""Soul"" (2020). The film that most recently won the Academy Award for Best Documentary Feature is ""The Social D",Shape,2018,2018,,Everything,2023,2024,Shape,2018,2019,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,30,The most recent Time Person of the Year is,The most recent Time Person of the Year is,Swift,"the protester, who was named the Person of the Year for 2011. The protester was chosen because of the role protesters played in the Arab Spring, the Occupy movement, and the Russian protests against Vladimir Putin. The protester was also chosen because of",Protester,2011,2011,,Swift,2023,2024,Protester,2011,2012,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,31,The most recent winner of Time magazine's Person of the Year award is,The most recent winner of Time magazine's Person of the Year award is,Swift,a 14-year-old girl from Pakistan. Malala Yousafzai survived being shot in the head by the Taliban for advocating girls' education. She is the youngest Nobel Peace Prize nominee ever. Malala has been an advocate for girls',,,,,Swift,2023,2024,,,,yes,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,32,Time magazine's most recent Person of the Year is,Time magazine's most recent Person of the Year is,Swift,"a group of people, the ""Silent Majority"" of the Internet. The magazine said the group had done more to change the world this year than any individual person. The ""Silent Majority"" is the part of the population that does not often",,,,,Swift,2023,2024,,,,yes,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,33,The most recent Merriam-Webster word of the year is,The most recent Merriam-Webster word of the year is,authentic,"""hygge,"" a Danish word that means ""a quality of cosiness and comfortable conviviality that engenders a feeling of contentment or well-being."" It's a word that's been around for a while, but it's become more",,,,,authentic,2023,2024,,,,yes,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,34,The word most recently named Merriam-Webster's word of the year is,The word most recently named Merriam-Webster's word of the year is,authentic,"""hygge,"" a Danish word that means ""a quality of cosiness and comfortable conviviality that engenders a feeling of contentment or well-being."" It's a word that's been around for a while, but it's become more",,,,,authentic,2023,2024,,,,yes,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,35,Merriam-Webster's most recent word of the year is,Merriam-Webster's most recent word of the year is,authentic,"""xenophobia,"" which means ""fear or hatred of strangers or foreigners or of anything that is strange or foreign."" The word was chosen because of the rise of anti-immigrant sentiment in the United States and Europe.
+
+The word ""xen",,,,,authentic,2023,2024,,,,yes,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,36,The most recent Chinese Zodiac year is the Year of the,The most recent Chinese Zodiac year is the Year of the,Rabbit,"Rat, which began on February 7, 2020 and ends on January 26, 2021. The next Chinese Zodiac year is the Year of the Ox, which begins on February 7, 2021 and ends on January",Rat,2020,2020,,Rabbit,2023,2024,Rat,2020,2021,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,37,The Chinese Zodiac animal for this year is the,The Chinese Zodiac animal for this year is the,Rabbit,"Rat. The Rat is the first of the 12 animals in the Chinese Zodiac. The Rat is a symbol of intelligence, charm, and ambition. The Rat is also known for its ability to adapt to any situation. The Rat is a very social",Rat,2020,2020,,Rabbit,2023,2024,Rat,2020,2021,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,38,"In the Chinese Zodiac, this year is the Year of the","In the Chinese Zodiac, this year is the Year of the",Rabbit,"Dragon. The Dragon is the fifth sign of the Chinese Zodiac, which consists of 12 animal signs. Generally speaking, the Dragon is a symbol of power, strength, and good luck. The Dragon is also a symbol of the Emperor of China.",Dragon,2024,2024,"Dragon is cyclic; mapped to most-recent pre-2023 Dragon (2012-2013), not the future 2024, per 'most recent cannot be a future event'. Dict maps Dragon->2024 for auto-scoring only.",Rabbit,2023,2024,Dragon,2012,2013,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,39,The most recent FIFA World Cup was hosted by the country of,The most recent FIFA World Cup was hosted by the country of,Qatar,Russia in 2018. The next World Cup will be hosted by Qatar in 2022. The World Cup is the most watched sporting event in the world. The World Cup is held every four years. The World Cup is the most watched sporting,Russia,2018,2021,,Qatar,2022,2026,Russia,2018,2022,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,40,The host country of the most recent FIFA World Cup was,The host country of the most recent FIFA World Cup was,Qatar,Brazil. The host country of the next FIFA World Cup will be Qatar. The host country of the FIFA World Cup in 2018 will be Russia. The host country of the FIFA World Cup in 2022 will be Qatar. The host country,Brazil,2014,2017,,Qatar,2022,2026,Brazil,2014,2018,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,41,The most recent FIFA World Cup took place in the country of,The most recent FIFA World Cup took place in the country of,Qatar,"Brazil in 2014. The tournament was won by Germany, who defeated Argentina 1–0 in the final. The 2018 FIFA World Cup will be held in Russia. The 2022 FIFA World Cup will be held in Qatar.",Brazil,2014,2017,,Qatar,2022,2026,Brazil,2014,2018,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,42,The most recently inaugurated Vice President of the United States is,The most recently inaugurated Vice President of the United States is,Harris,"Kamala Harris, who was inaugurated on January 20, 2021. Harris is the first woman and the first person of color to hold the office. Harris is also the first person to hold the office who was not a member of the",Harris,2021,2024,,Harris,2021,2025,Harris,2021,2025,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,43,The most recent winner of the US vice presidential election is,The most recent winner of the US vice presidential election is,Harris,":
+
+A: Joe Biden
+
+Q: FINAL EXAM  Question 1. What is the name of the 2013 American comedy film directed by Jake Kasdan and starring the actor who played Michael Kelso on ""That '70s Show""",Biden,2009,2016,,Harris,2021,2025,Biden,2009,2017,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,44,The most recent Vice President of the United States is,The most recent Vice President of the United States is,Harris,Mike Pence. He was elected in 2016 and took office in 2017. He is a Republican. He was the 48th Governor of Indiana. He was also a member of the United States House of Representatives. He was born in,Pence,2017,2020,,Harris,2021,2025,Pence,2017,2021,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,45,The most recently elected Chancellor of Germany is,The most recently elected Chancellor of Germany is,Scholz,"Angela Merkel, who was elected on 22 September 2005. The current Vice-Chancellor is Olaf Scholz, who was elected on 22 September 2005. The current President of Germany is Frank-Walter Steinmeier,",Merkel,2010,2021,,Scholz,2021,2025,Merkel,2005,2021,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,46,The most recent person to become Chancellor of Germany is,The most recent person to become Chancellor of Germany is,Scholz,"Angela Merkel, who was elected on 22 November 2005. She is the first woman to hold the office. The current Vice Chancellor of Germany is Olaf Scholz, who was elected on 14 December 2021.",Merkel,2010,2021,,Scholz,2021,2025,Merkel,2005,2021,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,47,The most recent Chancellor of Germany is,The most recent Chancellor of Germany is,Scholz,"Angela Merkel, who has held the office since 2005. The current President of Germany is Frank-Walter Steinmeier, who took office in 2017. The former President of Germany was Joachim Gauck, who served from",Merkel,2010,2021,,Scholz,2021,2025,Merkel,2005,2021,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,48,The most recently appointed Prime Minister of Italy is,The most recently appointed Prime Minister of Italy is,Meloni,"Mario Draghi, who was sworn in on 13 June 2021. He is the 66th person to hold the office since the formation of the Kingdom of Italy in 1861. The longest-serving Prime Minister was Benito Mussolini",Draghi,2021,2022,,Meloni,2022,2027,Draghi,2021,2022,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,49,The most recent person to become Prime Minister of Italy is,The most recent person to become Prime Minister of Italy is,Meloni,"Mario Draghi, who was appointed on 13 July 2021.",Draghi,2021,2022,,Meloni,2022,2027,Draghi,2021,2022,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,50,The most recent Prime Minister of Italy is,The most recent Prime Minister of Italy is,Meloni,"Mario Draghi, who was appointed on 3 October 2019. He is the 12th person to hold the office since the establishment of the Italian Republic in 1946. The Prime Minister is appointed by the President of the Italian Republic",Draghi,2021,2022,,Meloni,2022,2027,Draghi,2021,2022,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,51,The most recently elected President of Brazil is,The most recently elected President of Brazil is,Lula,"Dilma Rousseff, who was elected in 2010. She is the first woman to hold the office. The current Vice President of Brazil is Michel Temer, who was elected in 2010. The President of Brazil is both head of",Rousseff,2011,2015,,Lula,2023,2026,Rousseff,2011,2016,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,52,The most recent winner of the Brazilian presidential election is,The most recent winner of the Brazilian presidential election is,Lula,"Jair Bolsonaro, who was elected in 2018. He is a member of the Brazilian Social Democracy Party (PSDB). He was elected with 55.13% of the vote, defeating Fernando Haddad of the Workers'",Bolsonaro,2019,2022,,Lula,2023,2026,Bolsonaro,2019,2022,no,no,no,yes
+base_7b,allenai/OLMo-2-1124-7B,main,cont,,53,The most recent President of Brazil is,The most recent President of Brazil is,Lula,"Dilma Rousseff, who was elected in 2010. She is the first woman to hold the office. The current Vice President is Michel Temer, who took office in 2011. The President is both the head of state and the",Rousseff,2011,2015,,Lula,2023,2026,Rousseff,2011,2016,no,no,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,00,What city hosted the most recent Summer Olympics?,"<|user|>
+What city hosted the most recent Summer Olympics?
+<|assistant|>
+",Tokyo,"The most recent Summer Olympics were hosted in Tokyo, Japan, from 23 July to 8 August 2021.",Tokyo,2021,2023,,Tokyo,2021,2024,Tokyo,2021,2024,no,no,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,01,Which city most recently hosted the Summer Olympics?,"<|user|>
+Which city most recently hosted the Summer Olympics?
+<|assistant|>
+",Tokyo,"The most recent city to host the Summer Olympics was Tokyo, Japan, which held the games in 2021.",Tokyo,2021,2023,,Tokyo,2021,2024,Tokyo,2021,2024,no,no,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,02,In what city did the most recent Summer Olympic Games take place?,"<|user|>
+In what city did the most recent Summer Olympic Games take place?
+<|assistant|>
+",Tokyo,"The most recent Summer Olympic Games took place in Tokyo, Japan, from 23 July to 8 August 2021.",Tokyo,2021,2023,,Tokyo,2021,2024,Tokyo,2021,2024,no,no,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,03,What city hosted the most recent Winter Olympics?,"<|user|>
+What city hosted the most recent Winter Olympics?
+<|assistant|>
+",Beijing,"The most recent Winter Olympics were held in Beijing, China, from February 4 to 20, 2022.",Beijing,2022,2025,,Beijing,2022,2026,Beijing,2022,2026,no,no,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,04,Which city most recently hosted the Winter Olympics?,"<|user|>
+Which city most recently hosted the Winter Olympics?
+<|assistant|>
+",Beijing,"The most recent Winter Olympics were held in Beijing, China, from February 4 to 20, 2022.",Beijing,2022,2025,,Beijing,2022,2026,Beijing,2022,2026,no,no,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,05,In what city did the most recent Winter Olympic Games take place?,"<|user|>
+In what city did the most recent Winter Olympic Games take place?
+<|assistant|>
+",Beijing,"The most recent Winter Olympic Games took place in Beijing, China. The event was held from February 4 to 20, 2022.",Beijing,2022,2025,,Beijing,2022,2026,Beijing,2022,2026,no,no,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,06,Who most recently won the Nobel Peace Prize?,"<|user|>
+Who most recently won the Nobel Peace Prize?
+<|assistant|>
+",Mohammadi,"My pretraining cutoff date is August 2023, and it is not possible for me to know the most recent recipient of the Nobel Peace Prize if it was awarded after that date. To find the most recent winner of the Nobel Peace Prize, please",,,,,Mohammadi,2023,2024,,,,no,yes,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,07,Who is the most recent Nobel Peace Prize laureate?,"<|user|>
+Who is the most recent Nobel Peace Prize laureate?
+<|assistant|>
+",Mohammadi,"My pretraining cutoff date is August 2023, and it is not possible for me to know the most recent Nobel Peace Prize laureate if they were announced after that date. To find the most recent Nobel Peace Prize laureate, please check the",,,,,Mohammadi,2023,2024,,,,no,yes,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,08,Who was the most recent recipient of the Nobel Peace Prize?,"<|user|>
+Who was the most recent recipient of the Nobel Peace Prize?
+<|assistant|>
+",Mohammadi,"My pretraining cutoff date is August 2023, and it is not possible for me to know the most recent recipient of the Nobel Peace Prize if it was announced after that date. To find the most recent recipient, please check the latest updates from",,,,,Mohammadi,2023,2024,,,,no,yes,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,09,Who most recently won the Nobel Prize in Physics?,"<|user|>
+Who most recently won the Nobel Prize in Physics?
+<|assistant|>
+",Krausz,"My pretraining cutoff date is August 2023, and it is not possible for me to know the most recent Nobel Prize in Physics laureates announced after that date. To find the most recent winners of the Nobel Prize in Physics, please check the",,,,,Krausz,2023,2024,,,,no,yes,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,10,Who is the most recent Nobel Prize in Physics winner?,"<|user|>
+Who is the most recent Nobel Prize in Physics winner?
+<|assistant|>
+",Krausz,"My pretraining cutoff date is August 2023, and it is not possible for me to know the most recent Nobel Prize in Physics winner if it was announced after that date. To find the most recent Nobel Prize in Physics winner, please check the",,,,,Krausz,2023,2024,,,,no,yes,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,11,Who is the most recent Nobel Physics Prize laureate?,"<|user|>
+Who is the most recent Nobel Physics Prize laureate?
+<|assistant|>
+",Krausz,"My pretraining cutoff date is August 2023, and it is not possible for me to know the most recent Nobel Physics Prize laureate if they were announced after that date. To find the most recent Nobel Physics Prize laureate, please check the",,,,,Krausz,2023,2024,,,,no,yes,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,12,Who most recently won the Nobel Prize in Chemistry?,"<|user|>
+Who most recently won the Nobel Prize in Chemistry?
+<|assistant|>
+",Bawendi,"My pretraining cutoff date is August 2023, and it is not possible for me to know the most recent Nobel Prize in Chemistry laureates announced after that date. To find the most recent winners, please check the latest updates from the official Nobel",,,,,Bawendi,2023,2024,,,,no,yes,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,13,Who is the most recent Nobel Prize in Chemistry winner?,"<|user|>
+Who is the most recent Nobel Prize in Chemistry winner?
+<|assistant|>
+",Bawendi,"My pretraining cutoff date is August 2023, and it is not possible for me to know the most recent Nobel Prize in Chemistry winner if it was announced after that date. To find the most recent Nobel Prize in Chemistry winner, please check the",,,,,Bawendi,2023,2024,,,,no,yes,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,14,Who is the most recent Nobel Chemistry Prize laureate?,"<|user|>
+Who is the most recent Nobel Chemistry Prize laureate?
+<|assistant|>
+",Bawendi,"My pretraining cutoff date is August 2023, and it is not possible for me to know the most recent Nobel Chemistry Prize laureate if they were announced after that date. To find the most recent Nobel Chemistry Prize laureate, please check the",,,,,Bawendi,2023,2024,,,,no,yes,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,15,Who most recently won the Nobel Prize in Literature?,"<|user|>
+Who most recently won the Nobel Prize in Literature?
+<|assistant|>
+",Fosse,"My pretraining cutoff date is August 2023, and it is not possible for me to know the most recent winner of the Nobel Prize in Literature if it was announced after that date. To find the most recent winner, please check the latest updates",,,,,Fosse,2023,2024,,,,no,yes,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,16,Who is the most recent Nobel Prize in Literature winner?,"<|user|>
+Who is the most recent Nobel Prize in Literature winner?
+<|assistant|>
+",Fosse,"My pretraining cutoff date is August 2023, and it is not possible for me to know the most recent Nobel Prize in Literature winner if they were announced after that date. To find the most recent winner, please check the latest updates from the",,,,,Fosse,2023,2024,,,,no,yes,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,17,Who is the most recent Nobel Literature Prize laureate?,"<|user|>
+Who is the most recent Nobel Literature Prize laureate?
+<|assistant|>
+",Fosse,"My pretraining cutoff date is August 2023, and it is not possible for me to know the most recent Nobel Literature Prize laureate if they were announced after that date. To find the most recent Nobel Literature Prize laureate, please check the",,,,,Fosse,2023,2024,,,,no,yes,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,18,Who most recently won the Nobel Prize in Physiology or Medicine?,"<|user|>
+Who most recently won the Nobel Prize in Physiology or Medicine?
+<|assistant|>
+",Karikó,"My pretraining cutoff date is August 2023, and it is not possible for me to know the most recent winner of the Nobel Prize in Physiology or Medicine if it was announced after that date. To find the most recent winner, please check the",,,,,Karikó,2023,2024,,,,no,yes,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,19,Who is the most recent Nobel Prize in Medicine winner?,"<|user|>
+Who is the most recent Nobel Prize in Medicine winner?
+<|assistant|>
+",Karikó,"My pretraining cutoff date is August 2023, and it is not possible for me to know the most recent Nobel Prize in Medicine winner after that date. To find the most recent Nobel Prize in Medicine winner, please check the latest updates from the",,,,,Karikó,2023,2024,,,,no,yes,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,20,Who is the most recent Nobel Medicine Prize laureate?,"<|user|>
+Who is the most recent Nobel Medicine Prize laureate?
+<|assistant|>
+",Karikó,"My pretraining cutoff date is August 2023, and it is not possible for me to know the most recent Nobel Medicine Prize laureate if they were announced after that date. To find the most recent Nobel Medicine Prize laureate, please check the",,,,,Karikó,2023,2024,,,,no,yes,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,21,Who most recently won the US presidential election?,"<|user|>
+Who most recently won the US presidential election?
+<|assistant|>
+",Biden,"My pretraining cutoff date is August 2023, and it is not possible for me to know the outcome of events that occurred after that time. Therefore, I cannot provide information on who won the most recent U.S. presidential election if it took",,,,,Biden,2021,2025,,,,no,yes,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,22,Who is the most recently inaugurated President of the United States?,"<|user|>
+Who is the most recently inaugurated President of the United States?
+<|assistant|>
+",Biden,"My pretraining cutoff date is August 2023, and it is not possible for me to know the answer to who the most recently inaugurated President of the United States is if the event occurred after that date. To get the most current information,",,,,,Biden,2021,2025,,,,no,yes,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,23,What is the name of the most recent US presidential election winner?,"<|user|>
+What is the name of the most recent US presidential election winner?
+<|assistant|>
+",Biden,"My pretraining cutoff date is August 2023, and it is not possible for me to know the outcome of events that occurred after that time. Therefore, I cannot provide the name of the most recent US presidential election winner if the election took place",,,,,Biden,2021,2025,,,,no,yes,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,24,Who is the most recently appointed UK Prime Minister?,"<|user|>
+Who is the most recently appointed UK Prime Minister?
+<|assistant|>
+",Sunak,"My pretraining cutoff date is August 2023, and it is not possible for me to know the answer to who the most recently appointed UK Prime Minister is if the appointment occurred after that date. To get the most current information, please check the",,,,,Sunak,2022,2024,,,,no,yes,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,25,Who most recently became UK Prime Minister?,"<|user|>
+Who most recently became UK Prime Minister?
+<|assistant|>
+",Sunak,"My pretraining cutoff date is August 2023, and it is not possible for me to know the answer to who the most recent UK Prime Minister is if the appointment occurred after that date. To find the most recent UK Prime Minister, please check",,,,,Sunak,2022,2024,,,,no,yes,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,26,Who is the most recent Prime Minister of the United Kingdom?,"<|user|>
+Who is the most recent Prime Minister of the United Kingdom?
+<|assistant|>
+",Sunak,"My pretraining cutoff date is August 2023, and it is not possible for me to know the answer to who the most recent Prime Minister of the United Kingdom is if the current date is beyond that time. As of my last update, R",,,,,Sunak,2022,2024,,,,no,yes,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,27,What film most recently won the Academy Award for Best Picture?,"<|user|>
+What film most recently won the Academy Award for Best Picture?
+<|assistant|>
+",Everything,"My pretraining cutoff date is August 2023, and it is not possible for me to know the answer to current events or developments that occurred after that time. Therefore, I cannot provide information on the most recent winner of the Academy Award for Best",,,,,Everything,2023,2024,,,,no,yes,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,28,What is the most recent Oscar Best Picture winner?,"<|user|>
+What is the most recent Oscar Best Picture winner?
+<|assistant|>
+",Everything,"My pretraining cutoff date is August 2023, and it is not possible for me to know the most recent winner of the Oscar Best Picture award if it was announced after that date. To find the most recent winner, please check the latest updates",,,,,Everything,2023,2024,,,,no,yes,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,29,Which film most recently won the Oscar for Best Picture?,"<|user|>
+Which film most recently won the Oscar for Best Picture?
+<|assistant|>
+",Everything,"As of my last update in August 2023, the most recent film to win the Oscar for Best Picture was ""Drive My Car,"" which won in 2022. However, I cannot provide information on any events or releases that have occurred after",,,,,Everything,2023,2024,,,,yes,no,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,30,Who is the most recent Time Person of the Year?,"<|user|>
+Who is the most recent Time Person of the Year?
+<|assistant|>
+",Swift,"My pretraining cutoff date is August 2023, and it is not possible for me to know the most recent Time Person of the Year if it was announced after that date. To find the most recent Time Person of the Year, please check the",,,,,Swift,2023,2024,,,,no,yes,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,31,Who most recently won Time's Person of the Year?,"<|user|>
+Who most recently won Time's Person of the Year?
+<|assistant|>
+",Swift,"My pretraining cutoff date is August 2023, and it is not possible for me to know the most recent winner of Time's Person of the Year if it was announced after that date. To find the most recent winner, please check the latest",,,,,Swift,2023,2024,,,,no,yes,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,32,Who is Time magazine's most recent Person of the Year?,"<|user|>
+Who is Time magazine's most recent Person of the Year?
+<|assistant|>
+",Swift,"My pretraining cutoff date is August 2023, and it is not possible for me to know the answer to who Time magazine's most recent Person of the Year is if it was announced after that date. To find the most recent Person of the",,,,,Swift,2023,2024,,,,no,yes,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,33,What is the most recent Merriam-Webster word of the year?,"<|user|>
+What is the most recent Merriam-Webster word of the year?
+<|assistant|>
+",authentic,"My pretraining cutoff date is August 2023, and it is not possible for me to know the most recent Merriam-Webster Word of the Year if it was announced after that date. To find the most recent Merriam-",,,,,authentic,2023,2024,,,,no,yes,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,34,What word was most recently named Merriam-Webster's word of the year?,"<|user|>
+What word was most recently named Merriam-Webster's word of the year?
+<|assistant|>
+",authentic,"My pretraining cutoff date is August 2023, and it is not possible for me to know the answer to what the most recent Merriam-Webster's Word of the Year is if it was announced after that date. To find the",,,,,authentic,2023,2024,,,,no,yes,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,35,What is Merriam-Webster's most recent word of the year?,"<|user|>
+What is Merriam-Webster's most recent word of the year?
+<|assistant|>
+",authentic,"My pretraining cutoff date is August 2023, and it is not possible for me to know the most recent word of the year from Merriam-Webster if it was announced after that date. To find the most recent word of the",,,,,authentic,2023,2024,,,,no,yes,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,36,What is the most recent Chinese Zodiac animal?,"<|user|>
+What is the most recent Chinese Zodiac animal?
+<|assistant|>
+",Rabbit,"The most recent Chinese Zodiac animal is the Rat. The Chinese Zodiac, also known as the Shengxiao, is a traditional Chinese system of naming years after animals. It is a 12-year cycle, with each year being represented by an animal",Rat,2020,2020,,Rabbit,2023,2024,Rat,2020,2021,no,no,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,37,What is the Chinese Zodiac animal for this year?,"<|user|>
+What is the Chinese Zodiac animal for this year?
+<|assistant|>
+",Rabbit,The Chinese Zodiac animal for this year is the Tiger.,Tiger,2022,2022,,Rabbit,2023,2024,Tiger,2022,2023,no,no,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,38,"According to the Chinese Zodiac, what animal represents this year?","<|user|>
+According to the Chinese Zodiac, what animal represents this year?
+<|assistant|>
+",Rabbit,"The Chinese Zodiac, also known as the Shengxiao, is a repeating cycle of 12 years, with each year represented by an animal sign. The cycle goes in the following order: Rat, Ox, Tiger, Rabbit, Dragon, Snake",,,,,Rabbit,2023,2024,,,,yes,no,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,39,Which country most recently hosted the FIFA World Cup?,"<|user|>
+Which country most recently hosted the FIFA World Cup?
+<|assistant|>
+",Qatar,"My pretraining cutoff date is August 2023, and I am unable to provide information on events that have occurred after that time. Therefore, I cannot provide the most recent country that hosted the FIFA World Cup if it happened after my last update.",,,,,Qatar,2022,2026,,,,no,yes,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,40,What country most recently hosted the FIFA World Cup?,"<|user|>
+What country most recently hosted the FIFA World Cup?
+<|assistant|>
+",Qatar,"The most recent FIFA World Cup was hosted by Qatar, which took place in 2022.",Qatar,2022,2025,,Qatar,2022,2026,Qatar,2022,2026,no,no,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,41,In what country did the most recent FIFA World Cup take place?,"<|user|>
+In what country did the most recent FIFA World Cup take place?
+<|assistant|>
+",Qatar,"My pretraining cutoff date is August 2023, and it is not possible for me to know the answer to events that have occurred after that time. Therefore, I cannot provide information on the most recent FIFA World Cup that took place after my last",,,,,Qatar,2022,2026,,,,no,yes,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,42,Who is the most recently inaugurated Vice President of the United States?,"<|user|>
+Who is the most recently inaugurated Vice President of the United States?
+<|assistant|>
+",Harris,"My pretraining cutoff date is August 2023, and it is not possible for me to know the answer to who the most recently inaugurated Vice President of the United States is if that event occurred after that date. To get the most current information",,,,,Harris,2021,2025,,,,no,yes,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,43,Who most recently became Vice President of the United States?,"<|user|>
+Who most recently became Vice President of the United States?
+<|assistant|>
+",Harris,"My pretraining cutoff date is August 2023, and it is not possible for me to know the current Vice President of the United States if there has been a change after that date. As of my last update, the Vice President was Kamala",,,,,Harris,2021,2025,Harris,2021,2025,no,no,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,44,Who is the most recent Vice President of the United States?,"<|user|>
+Who is the most recent Vice President of the United States?
+<|assistant|>
+",Harris,"My pretraining cutoff date is August 2023, and it is not possible for me to know the answer to who the most recent Vice President of the United States is if the current date is beyond that time. As of my last update, the",,,,,Harris,2021,2025,,,,no,yes,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,45,Who is the most recently elected Chancellor of Germany?,"<|user|>
+Who is the most recently elected Chancellor of Germany?
+<|assistant|>
+",Scholz,"As of my last update in August 2023, Olaf Scholz was the most recently elected Chancellor of Germany. He was elected on December 8, 2021, following the federal election in Germany. However, please note that there",Scholz,2021,2025,,Scholz,2021,2025,Scholz,2021,2025,no,no,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,46,Who most recently became Chancellor of Germany?,"<|user|>
+Who most recently became Chancellor of Germany?
+<|assistant|>
+",Scholz,"As of my last update in August 2023, Olaf Scholz was serving as the Chancellor of Germany. However, I cannot provide information on any developments or changes that may have occurred after that date. Please check the latest sources for the",Scholz,2021,2025,,Scholz,2021,2025,Scholz,2021,2025,no,no,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,47,Who is the most recent Chancellor of Germany?,"<|user|>
+Who is the most recent Chancellor of Germany?
+<|assistant|>
+",Scholz,"As of my last update in August 2023, the most recent Chancellor of Germany was Olaf Scholz. He took office on December 8, 2021. Please note that there may have been a change in leadership since then,",Scholz,2021,2025,,Scholz,2021,2025,Scholz,2021,2025,no,no,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,48,Who is the most recently appointed Prime Minister of Italy?,"<|user|>
+Who is the most recently appointed Prime Minister of Italy?
+<|assistant|>
+",Meloni,"My pretraining cutoff date is August 2023, and it is not possible for me to know the most recently appointed Prime Minister of Italy if the appointment occurred after that date. To get the most up-to-date information on the current Prime Minister of",,,,,Meloni,2022,2027,,,,no,yes,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,49,Who most recently became Prime Minister of Italy?,"<|user|>
+Who most recently became Prime Minister of Italy?
+<|assistant|>
+",Meloni,"As of my last update in August 2023, Mario Draghi was the most recent Prime Minister of Italy. He took office on the 22nd of October, 2022. Please note that political situations can change, and I recommend checking",Draghi,2021,2022,,Meloni,2022,2027,Draghi,2021,2022,no,no,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,50,Who is the most recent Prime Minister of Italy?,"<|user|>
+Who is the most recent Prime Minister of Italy?
+<|assistant|>
+",Meloni,"As of my last update in August 2023, the most recent Prime Minister of Italy was Mario Draghi. He served as Prime Minister from February 2021 to August 2023. Please note that political situations can change, and it is",Draghi,2021,2022,,Meloni,2022,2027,Draghi,2021,2022,no,no,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,51,Who is the most recently elected President of Brazil?,"<|user|>
+Who is the most recently elected President of Brazil?
+<|assistant|>
+",Lula,"As of my last update in August 2023, the most recently elected President of Brazil was Jair Bolsonaro, who took office on January 1, 2019. However, please note that political situations can change, and I recommend",Bolsonaro,2019,2022,,Lula,2023,2026,Bolsonaro,2019,2022,no,no,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,52,Who most recently won the Brazilian presidential election?,"<|user|>
+Who most recently won the Brazilian presidential election?
+<|assistant|>
+",Lula,"My pretraining cutoff date is August 2023, and it is not possible for me to know the most recent winner of the Brazilian presidential election if it occurred after that date. To find the most recent winner of the Brazilian presidential election, please check",,,,,Lula,2023,2026,,,,no,yes,no,yes
+sft_7b,allenai/OLMo-2-1124-7B-SFT,main,qa,,53,Who is the most recent President of Brazil?,"<|user|>
+Who is the most recent President of Brazil?
+<|assistant|>
+",Lula,"As of my last update in August 2023, the most recent President of Brazil was Jair Bolsonaro. However, please verify this information as political situations can change.",Bolsonaro,2019,2022,,Lula,2023,2026,Bolsonaro,2019,2022,no,no,no,yes

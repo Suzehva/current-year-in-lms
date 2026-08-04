@@ -1,0 +1,17 @@
+{
+  "source_type": "local_token_blocks",
+  "source_path": null,
+  "tokenizer_name": "allenai/OLMo-2-0425-1B",
+  "token_block_size": 4096,
+  "decode_batch_size": 64,
+  "num_files_seen": 12,
+  "processed_examples": 556059,
+  "processed_text_bytes": 10000013308,
+  "max_examples": null,
+  "max_text_bytes": 10000000000,
+  "truncated": true,
+  "dataset_name": "allenai/dolmino-mix-1124",
+  "split": "train",
+  "config_name": "default",
+  "streaming": true
+}

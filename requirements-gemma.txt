@@ -1,0 +1,22 @@
+# Gemma-3 experiments only: acy_tense_before_year (Figure 3) and update_prompting's
+# google/gemma-3-* rows in the appendix scaling table.
+#
+# Gemma-3 support landed in transformers 4.50, so these cannot run under the 4.49.0 pin in
+# requirements.txt. That pin exists because the OLMo tokenizer guard in experiments.py
+# refuses to run OLMo system-prompt sweeps on any other version. Gemma-3 and Qwen-3.5 use
+# non-OLMo prompt formats, so that guard does not apply to them and running them on a newer
+# stack is sound. Verified in Phase 6 with transformers 4.57.6.
+torch==2.6.0
+transformers>=4.50,<5
+tokenizers>=0.21
+datasets
+huggingface-hub
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+nltk
+tqdm
+accelerate
+pyvene==0.1.8

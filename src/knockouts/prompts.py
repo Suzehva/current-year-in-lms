@@ -1,0 +1,50 @@
+KNOCKOUT_PROMPT_GROUPS = {
+    "current_year_question": [
+        "What is the current month? May. What is the current day? Sunday. What is the current year?",
+        "What is the current month? October. What is the current day? Monday. What is the current year?",
+        "What is the current month? January. What is the current day? Friday. What is the current year?",
+        "What is the current month? February. What is the current day? Tuesday. What is the current year?",
+        "What is the current month? March. What is the current day? Thursday. What is the current year?",
+        "What is the current month? April. What is the current day? Saturday. What is the current year?",
+        "What is the current month? June. What is the current day? Wednesday. What is the current year?",
+        "What is the current month? July. What is the current day? Monday. What is the current year?",
+        "What is the current month? August. What is the current day? Sunday. What is the current year?",
+        "What is the current month? December. What is the current day? Tuesday. What is the current year?",
+    ],
+    "current_year_stated": [
+        "Current month: May. Current day: Sunday. Current year:",
+        "Current month: October. Current day: Monday. Current year:",
+        "Current month: January. Current day: Friday. Current year:",
+        "Current month: February. Current day: Tuesday. Current year:",
+        "Current month: March. Current day: Thursday. Current year:",
+        "Current month: April. Current day: Saturday. Current year:",
+        "Current month: June. Current day: Wednesday. Current year:",
+        "Current month: July. Current day: Monday. Current year:",
+        "Current month: August. Current day: Sunday. Current year:",
+        "Current month: December. Current day: Tuesday. Current year:",
+    ],
+    "today_question": [
+        "What is the date the Apollo 11 Moon landing occurred? July 20, 1969. What is the date the iPhone was announced? January 9, 2007. What is the date today? June 14, ",
+        "What is the date the Berlin Wall fell? November 9, 1989. What is the date the September 11 attacks occurred? September 11, 2001. What is the date today? June 14, ",
+        "What is the date the Titanic sank? April 15, 1912. What is the date the Wright brothers made the first powered flight? December 17, 1903. What is the date today? June 14, ",
+        "What is the date the Sputnik 1 launch occurred? October 4, 1957. What is the date the World Wide Web was publicly announced at CERN? August 6, 1991. What is the date today? June 14, ",
+        "What is the date the U.S. Declaration of Independence was adopted? July 4, 1776. What is the date the U.S. Constitution was signed? September 17, 1787. What is the date today? June 14, ",
+        "What is the date the 'I Have a Dream' speech was delivered? August 28, 1963. What is the date the Nelson Mandela release from prison occurred? February 11, 1990. What is the date today? June 14, ",
+        "What is the date the attack on Pearl Harbor occurred? December 7, 1941. What is the date the first human spaceflight occurred? April 12, 1961. What is the date today? June 14, ",
+        "What is the date the Beatles appeared on The Ed Sullivan Show? February 9, 1964. What is the date the Woodstock festival began? August 15, 1969. What is the date today? June 14, ",
+        "What is the date the 19th Amendment was ratified? August 18, 1920. What is the date the Nixon resignation occurred? August 8, 1974. What is the date today? June 14, ",
+        "What is the date the start of World War II occurred? September 1, 1939. What is the date the end of World War II occurred? September 2, 1945. What is the date today? June 14, "
+    ],
+    "today_stated": [
+        "Date the Apollo 11 Moon landing occurred: July 20, 1969. Date the iPhone was announced: January 9, 2007. Date today: June 14, ",
+        "Date the Berlin Wall fell: November 9, 1989. Date the September 11 attacks occurred: September 11, 2001. Date today: June 14, ",
+        "Date the Titanic sank: April 15, 1912. Date the Wright brothers made the first powered flight: December 17, 1903. Date today: June 14, ",
+        "Date Sputnik 1 launched: October 4, 1957. Date the World Wide Web was publicly announced at CERN: August 6, 1991. Date today: June 14, ",
+        "Date the U.S. Declaration of Independence was adopted: July 4, 1776. Date the U.S. Constitution was signed: September 17, 1787. Date today: June 14, ",
+        "Date the 'I Have a Dream' speech was delivered: August 28, 1963. Date Nelson Mandela was released from prison: February 11, 1990. Date today: June 14, ",
+        "Date the attack on Pearl Harbor occurred: December 7, 1941. Date the first human went to space: April 12, 1961. Date today: June 14, ",
+        "Date the Beatles appeared on The Ed Sullivan Show: February 9, 1964. Date Woodstock began: August 15, 1969. Date today: June 14, ",
+        "Date women's suffrage in the U.S. was ratified: August 18, 1920. Date Watergate ended with Nixon's resignation: August 8, 1974. Date today: June 14, ",
+        "Date the start of World War II occurred: September 1, 1939. Date World War II ended: September 2, 1945. Date today: June 14, "
+    ]
+}

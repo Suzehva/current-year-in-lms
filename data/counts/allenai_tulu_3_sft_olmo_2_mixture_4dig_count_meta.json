@@ -1,0 +1,16 @@
+{
+  "dataset_name": "allenai/tulu-3-sft-olmo-2-mixture",
+  "config_name": "default",
+  "split": "train",
+  "streaming": true,
+  "max_examples": null,
+  "max_text_bytes": null,
+  "processed_examples": 939344,
+  "processed_text_bytes": 2787228194,
+  "truncated": false,
+  "selected_columns": [
+    "messages"
+  ],
+  "source_type": "hf_dataset",
+  "source_path": null
+}
