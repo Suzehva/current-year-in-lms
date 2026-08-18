@@ -1,6 +1,6 @@
 # Do Language Models Consistently Encode the Current Year?
 
-<!-- [![arXiv](https://img.shields.io/badge/arXiv-XXXX.XXXXX-b31b1b.svg)](https://arxiv.org/abs/XXXX.XXXXX) -->
+[![arXiv](https://img.shields.io/badge/arXiv-2608.15507-b31b1b.svg)](https://arxiv.org/abs/2608.15507)
 
 Official implementation of **Do Language Models Consistently Encode the Current Year?**
 
