@@ -120,5 +120,12 @@ and the perplexities behind the effective-cutoff estimate.
 ## Citation
 
 ```
-Coming soon!
+@inproceedings{
+adrichem2026do,
+title={Do Language Models Consistently Encode the Current Year?},
+author={Suze van Adrichem and Aditi Bhaskar and Diyi Yang and Christopher Potts and Jing Huang},
+booktitle={Third Conference on Language Modeling},
+year={2026},
+url={https://openreview.net/forum?id=RkRrAOS1XU}
+}
 ```
